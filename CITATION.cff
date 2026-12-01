@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Please cite the version-specific Zenodo record for the companion you used.
+title: "TRAPPIST-1-inspired resonant chain: linear proof companion"
+type: software
+authors:
+  - family-names: Strinz
+    given-names: Will
+    orcid: "https://orcid.org/0009-0007-7682-8284"
+version: "1.0.1"
+license: CC-BY-4.0
+repository-code: "https://github.com/wstrinz/trappist-1-linear-companion"
+abstract: "Validated interval tapes and a replay runner for existence and reduced linear stability of a seven-planet resonant chain at one conservative ADM 1PN parameter point."
